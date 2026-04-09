@@ -1,0 +1,12 @@
+{
+  "original_file": "2020数模国赛赛题.zip",
+  "original_size_bytes": 190804018,
+  "part_size_bytes": 52428800,
+  "parts": [
+    ".split_parts/07ce3df97dc3/part001.bin",
+    ".split_parts/07ce3df97dc3/part002.bin",
+    ".split_parts/07ce3df97dc3/part003.bin",
+    ".split_parts/07ce3df97dc3/part004.bin"
+  ],
+  "how_to_restore": "Use a small script to concat parts in order into original file path."
+}
